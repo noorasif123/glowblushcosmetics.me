@@ -1,0 +1,18 @@
+<label class="flex flex-col gap-2 p-3.5 rounded-2xl border border-blush-200 cursor-pointer hover:bg-blush-50 transition">
+  <div class="flex items-center gap-3">
+    <input type="radio" name="payment" value="JazzCash / Easypaisa" onchange="toggleJazzCashBox()" class="accent-[#B76E79]" />
+    <div>
+      <p class="text-sm font-semibold text-espresso-900">JazzCash / Easypaisa</p>
+      <p class="text-xs text-espresso-500">Send payment to our JazzCash number below</p>
+    </div>
+  </div>
+  <div id="jazzCashDetails" class="hidden ml-7 bg-blush-50 border border-blush-200 rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+    <div>
+      <p class="text-[11px] text-espresso-500">JazzCash Number</p>
+      <p class="text-sm font-bold text-rosegold-700 tracking-wide">03499557890</p>
+    </div>
+    <button type="button" onclick="copyJazzCash(event)" class="px-3 py-1.5 rounded-full text-[11px] font-semibold bg-white border border-rosegold-400 text-rosegold-700 hover:bg-blush-100 transition">
+      Copy
+    </button>
+  </div>
+</label>
